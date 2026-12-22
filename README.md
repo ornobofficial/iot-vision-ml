@@ -12,7 +12,9 @@ Machine learning for computer vision on IoT robots. This repo is the vision modu
 - Model: YOLOv8n pretrained on COCO (Ultralytics 8.4.254, PyTorch 2.14.1, CPU)
 - Data: COCO val2017, all 5,000 images, labels kept for 12 classes only (person, chair, bottle, laptop, cup, book, dining table, backpack, handbag, cell phone, potted plant, tv); crowd boxes excluded. "door" is not a COCO class, so it is not included.
 - Evaluation: image size 640, confidence 0.001, IoU 0.7, batch 16. The official weights were trained on COCO train2017, so val2017 is held-out data.
+- Library versions are in requirements.txt.
 
+  
 ## Results
 | Class | Precision | Recall | mAP50 | mAP50-95 |
 |---|---|---|---|---|
